@@ -4,11 +4,11 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=prajavis&label=Profile%20views&color=0e75b6&style=flat" alt="prajavis" /> </p>
 
-- 🔭 I’m currently working on **ichat Web Application**
+- 🔭 I’m currently working in **Flipkart**
 
-- 🌱 I’m currently learning **Node**
+- 🌱 I’m currently learning **Android Development**
 
-- 💬 Ask me about **c++ ,data structures and javascript**
+- 💬 Ask me about **c++ ,data structures , javascript, android dev,git ,kotlin**
 
 - 📫 How to reach me **prajavi.sharma7@gmail.com**
 

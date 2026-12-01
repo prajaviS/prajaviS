@@ -6,7 +6,7 @@
 <h3 align="center">A passionate frontend & mobile developer from India 🇮🇳</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=prajavis&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="prajavis" />
+  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="280" alt="Girl Programmer Animation" />
   <a href="https://drive.google.com/file/d/1wxdjhzSBeO5vZym6ppIy9aONhR8N5nFx/view?usp=sharing" target="_blank">
     <img src="https://img.shields.io/badge/Resume_%26_Experience-00C853?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" />
   </a>

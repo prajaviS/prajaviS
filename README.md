@@ -1,9 +1,9 @@
 <!-- Animated Typing Header -->
+<!-- Static Top Line + Animated Second Line -->
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=920&height=48&lines=Hi+%F0%9F%91%8B%2C+I'm+Prajavi+Sharma;Frontend+%2B+Android+Developer+%40+Flipkart;Building+with+Kotlin%2C+Jetpack+Compose+%26+React+Native" alt="Hi, I'm Prajavi Sharma" />
+  <h1>Hi 👋, I'm Prajavi Sharma</h1>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=960&height=46&lines=A+passionate+frontend+%26+mobile+developer+from+India;Frontend+%2B+Android+Developer+%40+Flipkart;Building+with+Kotlin%2C+Jetpack+Compose+%26+React+Native" alt="Animated Developer Role" />
 </div>
-
-<h3 align="center">A passionate frontend & mobile developer from India 🇮🇳</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=prajavis&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="prajavis" />

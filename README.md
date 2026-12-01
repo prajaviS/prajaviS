@@ -1,41 +1,44 @@
+<!-- Animated Waving Gradient Banner -->
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7F52FF,50:3DDC84,100:00D2FF&height=210&section=header&text=Prajavi%20Sharma&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Frontend%20%26%20Mobile%20Developer%20%7C%20Flipkart&descAlignY=60&descSize=18" alt="Prajavi Sharma Banner" />
+</div>
 
-<h1 align="center">Hi 👋, I'm Prajavi Sharma</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+<!-- Live Typing Animation -->
+<div align="center">
+  <a href="https://github.com/prajaviS">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=3DDC84&center=true&vCenter=true&multiline=false&width=650&lines=Building+native+Android+UIs+with+Jetpack+Compose+%F0%9F%93%B1;Crafting+scalable+web+experiences+%40+Flipkart+%F0%9F%9A%80;Cross-platform+apps+with+React+Native+%26+Expo+%E2%9A%9B%EF%B8%8F;Problem+solving+with+C%2B%2B+%26+Data+Structures+%F0%9F%A7%A9" alt="Typing SVG" />
+  </a>
+</div>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=prajavis&label=Profile%20views&color=0e75b6&style=flat" alt="prajavis" /> </p>
+<br/>
 
-- 🔭 I’m currently working in **Flipkart**
+<!-- Profile Metrics & Social Pills -->
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=prajaviS&label=PROFILE+VIEWS&color=7F52FF&style=for-the-badge" alt="Profile Views" />
+  <a href="mailto:prajavi.sharma7@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://shorturl.at/CDMO3">
+    <img src="https://img.shields.io/badge/Experience_%26_Portfolio-00D2FF?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</div>
 
-- 🌱 I’m currently learning **Android Development**
+<br/>
 
-- 💬 Ask me about **c++ ,data structures , javascript, android dev,git ,kotlin**
+---
 
-- 📫 How to reach me **prajavi.sharma7@gmail.com**
+### 🧑‍💻 `whoami.kt` — Developer Snapshot
 
-- 📄 Know about my experiences [https://shorturl.at/CDMO3](https://drive.google.com/file/d/1wxdjhzSBeO5vZym6ppIy9aONhR8N5nFx/view?usp=sharing)
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/prajavis" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/linkedin.svg"alt="https://www.linkedin.com/in/prajavis" height="30" width="40" /></a>
-<a href="https://instagram.com/prajavi_shine" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/instagram.svg" alt="prajavi_shine" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/https://www.codechef.com/users/prajavi_sharma" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="https://www.codechef.com/users/prajavi_sharma" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/https://www.hackerrank.com/prajavi_sharma7" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/hackerrank.svg" alt="https://www.hackerrank.com/prajavi_sharma7" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/https://leetcode.com/prajavi_s/" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/leetcode.svg" alt="https://leetcode.com/prajavi_s/" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/https://auth.geeksforgeeks.org/user/prajavi_sharma/?" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/geeksforgeeks.svg" alt="https://auth.geeksforgeeks.org/user/prajavi_sharma/?" height="30" width="40" /></a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
- <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a>
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> 
-   <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> 
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="css3" width="40" height="40"/> </a>
-  <a href="https://devicon.dev/" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" alt="tailwind" width="40" height="40"/> </a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="html5" width="40" height="40"/> </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> 
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> </p>
-
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=prajavis&show_icons=true&locale=en&layout=compact" alt="prajavis" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=prajavis&" alt="prajavis" /></p>
+```kotlin
+data class Developer(
+    val name: String = "Prajavi Sharma",
+    val role: String = "Frontend & Android Developer",
+    val workplace: String = "Flipkart",
+    val location: String = "India",
+    val currentlyBuildingWith: List<String> = listOf("Kotlin", "Jetpack Compose", "React Native", "JavaScript"),
+    val askMeAbout: List<String> = listOf("Android UI", "C++ & DSA", "Frontend Architecture", "Git"),
+    val funFact: String = "Turning coffee and clean layouts into smooth user experiences ☕✨"
+)

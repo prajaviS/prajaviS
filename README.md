@@ -126,10 +126,10 @@
 
 <!-- Interactive Collapsible Extras -->
 <details>
-  <summary><b>📈 Click to expand Contribution Activity Graph &amp; Dev Quote</b></summary>
+  <summary><b>📈 Click to expand Contribution Summary &amp; Dev Quote</b></summary>
   <br/>
   <div align="center">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=prajavis&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" />
+    <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=prajavis&theme=tokyonight" alt="Contribution Summary" />
     <br/><br/>
     <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
   </div>

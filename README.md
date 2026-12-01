@@ -1,44 +1,52 @@
-<!-- Animated Waving Gradient Banner -->
+<!-- Animated Typing Header -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7F52FF,50:3DDC84,100:00D2FF&height=210&section=header&text=Prajavi%20Sharma&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Frontend%20%26%20Mobile%20Developer%20%7C%20Flipkart&descAlignY=60&descSize=18" alt="Prajavi Sharma Banner" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B%2C+I'm+Prajavi+Sharma;Frontend+%2B+Android+Developer+%40+Flipkart;Building+with+Kotlin%2C+Jetpack+Compose+%26+React+Native" alt="Hi, I'm Prajavi Sharma" />
 </div>
 
-<!-- Live Typing Animation -->
-<div align="center">
-  <a href="https://github.com/prajaviS">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=3DDC84&center=true&vCenter=true&multiline=false&width=650&lines=Building+native+Android+UIs+with+Jetpack+Compose+%F0%9F%93%B1;Crafting+scalable+web+experiences+%40+Flipkart+%F0%9F%9A%80;Cross-platform+apps+with+React+Native+%26+Expo+%E2%9A%9B%EF%B8%8F;Problem+solving+with+C%2B%2B+%26+Data+Structures+%F0%9F%A7%A9" alt="Typing SVG" />
+<h3 align="center">A passionate frontend & mobile developer from India 🇮🇳</h3>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=prajavis&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="prajavis" />
+  <a href="https://drive.google.com/file/d/1wxdjhzSBeO5vZym6ppIy9aONhR8N5nFx/view?usp=sharing" target="_blank">
+    <img src="https://img.shields.io/badge/Resume_%26_Experience-00C853?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" />
   </a>
-</div>
-
-<br/>
-
-<!-- Profile Metrics & Social Pills -->
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=prajaviS&label=PROFILE+VIEWS&color=7F52FF&style=for-the-badge" alt="Profile Views" />
   <a href="mailto:prajavi.sharma7@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://shorturl.at/CDMO3">
-    <img src="https://img.shields.io/badge/Experience_%26_Portfolio-00D2FF?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</div>
-
-<br/>
+</p>
 
 ---
 
-### 🧑‍💻 `whoami.kt` — Developer Snapshot
+<!-- Interactive Side-by-Side Intro + Animated GIF -->
+<table>
+  <tr>
+    <td width="62%" valign="top">
+      <h3>🚀 About Me</h3>
+      <ul>
+        <li>🔭 Currently working at <b>Flipkart</b></li>
+        <li>🌱 Building modern mobile apps with <b>Android Development</b>, <b>Kotlin</b> & <b>Jetpack Compose</b></li>
+        <li>⚡ Cross-platform & web stack: <b>React Native (Expo)</b>, <b>JavaScript</b>, <b>Node.js</b> & <b>Tailwind CSS</b></li>
+        <li>💬 Ask me about <b>C++, Data Structures, JavaScript, Android Dev, Git & Kotlin</b></li>
+        <li>📫 Reach me at <a href="mailto:prajavi.sharma7@gmail.com"><b>prajavi.sharma7@gmail.com</b></a></li>
+        <li>📄 Know about my experiences: <a href="https://drive.google.com/file/d/1wxdjhzSBeO5vZym6ppIy9aONhR8N5nFx/view?usp=sharing" target="_blank"><b>View Resume / Portfolio</b></a></li>
+      </ul>
+    </td>
+    <td width="38%" align="center">
+      <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="280" alt="Developer Coding Animation" />
+    </td>
+  </tr>
+</table>
 
-```kotlin
-data class Developer(
-    val name: String = "Prajavi Sharma",
-    val role: String = "Frontend & Android Developer",
-    val workplace: String = "Flipkart",
-    val location: String = "India",
-    val currentlyBuildingWith: List<String> = listOf("Kotlin", "Jetpack Compose", "React Native", "JavaScript"),
-    val askMeAbout: List<String> = listOf("Android UI", "C++ & DSA", "Frontend Architecture", "Git"),
-    val funFact: String = "Turning coffee and clean layouts into smooth user experiences ☕✨"
-)
+---
+
+### 🌐 Connect With Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/prajavis" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://instagram.com/prajavi_shine" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://leetcode.com/prajavi_s/" target="_blank">
+    <img src="

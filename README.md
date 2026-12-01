@@ -23,11 +23,11 @@
     <td width="60%" valign="top">
       <h3>🚀 About Me</h3>
       <ul>
-        <li>🔭 Currently working at <b>Flipkart</b></li>
-        <li>🌱 Building modern mobile apps with <b>Android Development</b>, <b>Kotlin</b> &amp; <b>Jetpack Compose</b></li>
-        <li>⚡ Cross-platform &amp; web stack: <b>React Native (Expo)</b>, <b>JavaScript</b>, <b>Node.js</b> &amp; <b>Tailwind CSS</b></li>
-        <li>💬 Ask me about <b>C++, Data Structures, JavaScript, Android Dev, Git &amp; Kotlin</b></li>
-        <li>📫 Reach me at <a href="mailto:prajavi.sharma7@gmail.com"><b>prajavi.sharma7@gmail.com</b></a></li>
+        <li>🔭 Software Application Engineer at <b>Flipkart</b> (Bengaluru), working on high-scale systems (58M+ users), performance &amp; reliability, release pipelines, and front-end checkout UIs</li>
+        <li>⚡ Full-stack &amp; web builder with <b>JavaScript</b>, <b>HTML</b>, <b>CSS</b>, <b>React</b>, <b>Node.js</b>, <b>Express.js</b>, <b>PostgreSQL</b>, <b>Redis</b> &amp; <b>MongoDB</b></li>
+        <li>📱 Also build mobile &amp; cross-platform features with <b>Kotlin</b>, <b>Android SDK</b>, <b>Jetpack Compose</b> &amp; <b>KMP</b></li>
+        <li>🧩 Problem solving &amp; fundamentals across <b>C++</b>, <b>Python</b>, <b>Java</b>, <b>SQL</b> &amp; <b>Git</b> — <b>500+ LeetCode problems</b> (1500+ rating), Hacktoberfest &amp; GSSoC</li>
+        <li>📫 Reach me at <a href="mailto:sharma.prajavi1117@gmail.com"><b>sharma.prajavi1117@gmail.com</b></a></li>
         <li>📄 Know about my experiences: <a href="https://drive.google.com/file/d/1wxdjhzSBeO5vZym6ppIy9aONhR8N5nFx/view?usp=sharing" target="_blank"><b>View Resume / Portfolio</b></a></li>
       </ul>
     </td>
@@ -36,7 +36,6 @@
     </td>
   </tr>
 </table>
-
 ---
 
 ### 🌐 Connect With Me

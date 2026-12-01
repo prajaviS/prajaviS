@@ -1,34 +1,140 @@
-<!-- Top Full-Width Header Banner -->
+<!-- Animated Typing Header -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1120,50:1E293B,100:0F172A&height=180&section=header&text=PRAJAVI%20SHARMA&fontSize=46&fontColor=F8FAFC&fontAlign=65&fontAlignY=45&desc=Frontend%20%2B%20Mobile%20Developer%20%7C%20Android%20%7C%20Flipkart&descSize=15&descColor=94A3B8&descAlign=65&descAlignY=68" alt="Prajavi Sharma Banner" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B%2C+I'm+Prajavi+Sharma;Frontend+%2B+Android+Developer+%40+Flipkart;Building+with+Kotlin%2C+Jetpack+Compose+%26+React+Native" alt="Hi, I'm Prajavi Sharma" />
+</div>
+
+<h3 align="center">A passionate frontend & mobile developer from India 🇮🇳</h3>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=prajavis&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="prajavis" />
+  <a href="https://drive.google.com/file/d/1wxdjhzSBeO5vZym6ppIy9aONhR8N5nFx/view?usp=sharing" target="_blank">
+    <img src="https://img.shields.io/badge/Resume_%26_Experience-00C853?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" />
+  </a>
+  <a href="mailto:prajavi.sharma7@gmail.com">
+    <img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
+
+---
+
+<!-- Interactive Side-by-Side Intro + Animated GIF -->
+<table>
+  <tr>
+    <td width="62%" valign="top">
+      <h3>🚀 About Me</h3>
+      <ul>
+        <li>🔭 Currently working at <b>Flipkart</b></li>
+        <li>🌱 Building modern mobile apps with <b>Android Development</b>, <b>Kotlin</b> & <b>Jetpack Compose</b></li>
+        <li>⚡ Cross-platform & web stack: <b>React Native (Expo)</b>, <b>JavaScript</b>, <b>Node.js</b> & <b>Tailwind CSS</b></li>
+        <li>💬 Ask me about <b>C++, Data Structures, JavaScript, Android Dev, Git & Kotlin</b></li>
+        <li>📫 Reach me at <a href="mailto:prajavi.sharma7@gmail.com"><b>prajavi.sharma7@gmail.com</b></a></li>
+        <li>📄 Know about my experiences: <a href="https://drive.google.com/file/d/1wxdjhzSBeO5vZym6ppIy9aONhR8N5nFx/view?usp=sharing" target="_blank"><b>View Resume / Portfolio</b></a></li>
+      </ul>
+    </td>
+    <td width="38%" align="center">
+      <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="280" alt="Developer Coding Animation" />
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🌐 Connect With Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/prajavis" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://instagram.com/prajavi_shine" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://leetcode.com/prajavi_s/" target="_blank">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+  </a>
+  <a href="https://www.codechef.com/users/prajavi_sharma" target="_blank">
+    <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" />
+  </a>
+  <a href="https://www.hackerrank.com/prajavi_sharma7" target="_blank">
+    <img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" alt="HackerRank" />
+  </a>
+  <a href="https://auth.geeksforgeeks.org/user/prajavi_sharma/" target="_blank">
+    <img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks" />
+  </a>
+</p>
+
+---
+
+### 🛠️ Languages and Tools
+
+<p align="left">
+  <a href="https://kotlinlang.org/" target="_blank" rel="noreferrer">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" alt="kotlin" width="42" height="42"/>
+  </a>
+  <a href="https://developer.android.com/jetpack/compose" target="_blank" rel="noreferrer">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jetpackcompose/jetpackcompose-original.svg" alt="jetpack compose" width="42" height="42"/>
+  </a>
+  <a href="https://developer.android.com/" target="_blank" rel="noreferrer">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" alt="android" width="42" height="42"/>
+  </a>
+  <a href="https://reactnative.dev/" target="_blank" rel="noreferrer">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="react native" width="42" height="42"/>
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="javascript" width="42" height="42"/>
+  </a>
+  <a href="https://nodejs.org" target="_blank" rel="noreferrer">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="nodejs" width="42" height="42"/>
+  </a>
+  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="42" height="42"/>
+  </a>
+  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="c" width="42" height="42"/>
+  </a>
+  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="html5" width="42" height="42"/>
+  </a>
+  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="css3" width="42" height="42"/>
+  </a>
+  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt="tailwind" width="42" height="42"/>
+  </a>
+  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" alt="bootstrap" width="42" height="42"/>
+  </a>
+  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="mysql" width="42" height="42"/>
+  </a>
+  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="git" width="42" height="42"/>
+  </a>
+</p>
+
+---
+
+### 📊 GitHub Stats & Streaks
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=prajavis&show_icons=true&theme=tokyonight&hide_border=true" alt="Prajavi's GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=prajavis&show_icons=true&locale=en&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
 
 <br/>
 
-### 🔴 About Me
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=prajavis&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
 
-<table>
-  <tr>
-    <td width="55%" valign="top">
+<br/>
 
-```javascript
-const prajavi = {
-  role: "Frontend & Mobile Developer",
-  workplace: "Flipkart",
-  location: "India 🇮🇳",
-  building: [
-    "Android & Jetpack Compose UIs",
-    "Scalable Web & Cross-Platform Apps"
-  ],
-  learning: [
-    "Android Architecture",
-    "React Native & Expo",
-    "DSA & System Design"
-  ],
-  tech: {
-    mobile: ["Kotlin", "Jetpack Compose", "React Native"],
-    frontend: ["JavaScript", "HTML5", "CSS3", "Tailwind", "Bootstrap"],
-    backend: ["Node.js"],
-    languagesAndDb: ["C++", "C", "MySQL", "Git"]
-  }
-};
+<!-- Interactive Collapsible Extras -->
+<details>
+  <summary><b>📈 Click to expand Contribution Activity Graph & Dev Quote</b></summary>
+  <br/>
+  <div align="center">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=prajavis&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" />
+    <br/><br/>
+    <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
+  </div>
+</details>

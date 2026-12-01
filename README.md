@@ -1,6 +1,6 @@
 <!-- Animated Typing Header -->
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B%2C+I'm+Prajavi+Sharma;Frontend+%2B+Android+Developer+%40+Flipkart;Building+with+Kotlin%2C+Jetpack+Compose+%26+React+Native" alt="Hi, I'm Prajavi Sharma" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Hi+%F0%9F%91%8B%2C+I'm+Prajavi+Sharma;Frontend+%2B+Android+Developer+%40+Flipkart;Building+with+Kotlin%2C+Jetpack+Compose+%26+React+Native" alt="Hi, I'm Prajavi Sharma" />
 </div>
 
 <h3 align="center">A passionate frontend & mobile developer from India 🇮🇳</h3>
@@ -17,22 +17,22 @@
 
 ---
 
-<!-- Interactive Side-by-Side Intro + Animated GIF -->
+<!-- Side-by-Side Intro + Girl Developer Animation -->
 <table>
   <tr>
-    <td width="62%" valign="top">
+    <td width="60%" valign="top">
       <h3>🚀 About Me</h3>
       <ul>
         <li>🔭 Currently working at <b>Flipkart</b></li>
-        <li>🌱 Building modern mobile apps with <b>Android Development</b>, <b>Kotlin</b> & <b>Jetpack Compose</b></li>
-        <li>⚡ Cross-platform & web stack: <b>React Native (Expo)</b>, <b>JavaScript</b>, <b>Node.js</b> & <b>Tailwind CSS</b></li>
-        <li>💬 Ask me about <b>C++, Data Structures, JavaScript, Android Dev, Git & Kotlin</b></li>
+        <li>🌱 Building modern mobile apps with <b>Android Development</b>, <b>Kotlin</b> &amp; <b>Jetpack Compose</b></li>
+        <li>⚡ Cross-platform &amp; web stack: <b>React Native (Expo)</b>, <b>JavaScript</b>, <b>Node.js</b> &amp; <b>Tailwind CSS</b></li>
+        <li>💬 Ask me about <b>C++, Data Structures, JavaScript, Android Dev, Git &amp; Kotlin</b></li>
         <li>📫 Reach me at <a href="mailto:prajavi.sharma7@gmail.com"><b>prajavi.sharma7@gmail.com</b></a></li>
         <li>📄 Know about my experiences: <a href="https://drive.google.com/file/d/1wxdjhzSBeO5vZym6ppIy9aONhR8N5nFx/view?usp=sharing" target="_blank"><b>View Resume / Portfolio</b></a></li>
       </ul>
     </td>
-    <td width="38%" align="center">
-      <img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="280" alt="Girl Coding Animation" />
+    <td width="40%" align="center" valign="middle">
+      <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="260" alt="Girl Programmer Animation" />
     </td>
   </tr>
 </table>
@@ -44,6 +44,9 @@
 <p align="left">
   <a href="https://www.linkedin.com/in/prajavis" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://instagram.com/prajavi_shine" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
   <a href="https://leetcode.com/prajavi_s/" target="_blank">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
@@ -65,46 +68,46 @@
 
 <p align="left">
   <a href="https://kotlinlang.org/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" alt="kotlin" width="42" height="42"/>
-  </a>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" alt="kotlin" width="40" height="40"/>
+  </a>&nbsp;&nbsp;
   <a href="https://developer.android.com/jetpack/compose" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jetpackcompose/jetpackcompose-original.svg" alt="jetpack compose" width="42" height="42"/>
-  </a>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jetpackcompose/jetpackcompose-original.svg" alt="jetpack compose" width="40" height="40"/>
+  </a>&nbsp;&nbsp;
   <a href="https://developer.android.com/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" alt="android" width="42" height="42"/>
-  </a>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" alt="android" width="40" height="40"/>
+  </a>&nbsp;&nbsp;
   <a href="https://reactnative.dev/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="react native" width="42" height="42"/>
-  </a>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="react native" width="40" height="40"/>
+  </a>&nbsp;&nbsp;
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="javascript" width="42" height="42"/>
-  </a>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
+  </a>&nbsp;&nbsp;
   <a href="https://nodejs.org" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="nodejs" width="42" height="42"/>
-  </a>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="nodejs" width="40" height="40"/>
+  </a>&nbsp;&nbsp;
   <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="42" height="42"/>
-  </a>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/>
+  </a>&nbsp;&nbsp;
   <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="c" width="42" height="42"/>
-  </a>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="c" width="40" height="40"/>
+  </a>&nbsp;&nbsp;
   <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="html5" width="42" height="42"/>
-  </a>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="html5" width="40" height="40"/>
+  </a>&nbsp;&nbsp;
   <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="css3" width="42" height="42"/>
-  </a>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="css3" width="40" height="40"/>
+  </a>&nbsp;&nbsp;
   <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt="tailwind" width="42" height="42"/>
-  </a>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt="tailwind" width="40" height="40"/>
+  </a>&nbsp;&nbsp;
   <a href="https://getbootstrap.com" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" alt="bootstrap" width="42" height="42"/>
-  </a>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" alt="bootstrap" width="40" height="40"/>
+  </a>&nbsp;&nbsp;
   <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="mysql" width="42" height="42"/>
-  </a>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="mysql" width="40" height="40"/>
+  </a>&nbsp;&nbsp;
   <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="git" width="42" height="42"/>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="git" width="40" height="40"/>
   </a>
 </p>
 
@@ -113,21 +116,21 @@
 ### 📊 GitHub Stats & Streaks
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=prajavis&show_icons=true&theme=tokyonight&hide_border=true" alt="Prajavi's GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=prajavis&show_icons=true&locale=en&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=prajavis&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=prajavis&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=prajavis&theme=tokyonight" alt="Top Languages by Repo" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=prajavis&theme=tokyonight" alt="Top Languages by Commit" />
 </div>
 
 <br/>
 
 <!-- Interactive Collapsible Extras -->
 <details>
-  <summary><b>📈 Click to expand Contribution Activity Graph & Dev Quote</b></summary>
+  <summary><b>📈 Click to expand Contribution Activity Graph &amp; Dev Quote</b></summary>
   <br/>
   <div align="center">
     <img src="https://github-readme-activity-graph.vercel.app/graph?username=prajavis&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" />

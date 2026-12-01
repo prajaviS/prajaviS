@@ -1,6 +1,6 @@
 <!-- Animated Typing Header -->
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Hi+%F0%9F%91%8B%2C+I'm+Prajavi+Sharma;Frontend+%2B+Android+Developer+%40+Flipkart;Building+with+Kotlin%2C+Jetpack+Compose+%26+React+Native" alt="Hi, I'm Prajavi Sharma" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=760&height=85&lines=Hi+%F0%9F%91%8B%2C+I'm+Prajavi+Sharma;Frontend+%2B+Android+Developer+%40+Flipkart;Building+with+Kotlin%2C+Jetpack+Compose;and+React+Native+%2B+Expo" alt="Hi, I'm Prajavi Sharma" />
 </div>
 
 <h3 align="center">A passionate frontend & mobile developer from India 🇮🇳</h3>
